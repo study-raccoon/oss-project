@@ -1,2 +1,7 @@
-# oss-project
-DKU OSS Project
+# ClouDo 클라우두 ☁️
+
+> 날씨의 'Cloud'와 일정의 'To-do'의 결합 : 해당 일정과 함께 그 장소에서의 일기예보를 동시에 보여주는 어플
+
+----
+
+## 
